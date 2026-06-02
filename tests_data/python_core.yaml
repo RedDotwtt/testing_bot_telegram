@@ -1,0 +1,103 @@
+test_name: "Програмування на Python: Основи та ООП"
+time_limit: 1500
+questions:
+  - id: 1
+    question: "Хто є творцем мови програмування Python?"
+    options: ["Джеймс Гослінг", "Гвідо ван Россум", "Б'ярн Страуструп", "Денніс Рітчі"]
+    answer: 1
+  - id: 2
+    question: "Який тип даних у Python є змінним (mutable)?"
+    options: ["tuple", "int", "list", "str"]
+    answer: 2
+  - id: 3
+    question: "Як створити порожній словник у Python?"
+    options: ["{}", "[]", "()", "dict[]"]
+    answer: 0
+  - id: 4
+    question: "Яке ключове слово використовується для оголошення функції?"
+    options: ["func", "define", "def", "function"]
+    answer: 2
+  - id: 5
+    question: "Який метод викликається автоматично при створенні нового об'єкта класу?"
+    options: ["__start__", "__init__", "__create__", "__new__"]
+    answer: 1
+  - id: 6
+    question: "Що означає параметр 'self' у методах класу?"
+    options: ["Посилання на поточний екземпляр класу", "Посилання на батьківський клас", "Глобальна змінна", "Захищений метод"]
+    answer: 0
+  - id: 7
+    question: "Який символ використовується для застосування декоратора до функції?"
+    options: ["#", "$", "@", "&"]
+    answer: 2
+  - id: 8
+    question: "Яке ключове слово використовується для створення анонімних функцій?"
+    options: ["anon", "lambda", "inline", "hidden"]
+    answer: 1
+  - id: 9
+    question: "Яка вбудована функція застосовує задану функцію до кожного елемента ітерабельного об'єкта?"
+    options: ["map()", "filter()", "reduce()", "apply()"]
+    answer: 0
+  - id: 10
+    question: "Що поверне вираз: [x for x in range(3)]?"
+    options: ["(0, 1, 2)", "[1, 2, 3]", "[0, 1, 2]", "Помилку"]
+    answer: 2
+  - id: 11
+    question: "Яке ключове слово перетворює функцію на генератор?"
+    options: ["return", "yield", "generate", "next"]
+    answer: 1
+  - id: 12
+    question: "Який блок використовується для перехоплення винятків?"
+    options: ["try / except", "catch / throw", "try / catch", "do / except"]
+    answer: 0
+  - id: 13
+    question: "Як примусово викликати виняток (помилку) у коді?"
+    options: ["throw", "error", "raise", "stop"]
+    answer: 2
+  - id: 14
+    question: "Який оператор використовується для перевірки ідентичності об'єктів (чи вказують вони на одну ділянку пам'яті)?"
+    options: ["==", "is", "equals", "==="]
+    answer: 1
+  - id: 15
+    question: "Що таке PEP 8?"
+    options: ["Менеджер пакетів", "Фреймворк", "Стиль написання коду (Guidelines)", "Алгоритм шифрування"]
+    answer: 2
+  - id: 16
+    question: "Який менеджер пакетів є стандартним для Python?"
+    options: ["npm", "pip", "gem", "apt"]
+    answer: 1
+  - id: 17
+    question: "Як імпортувати лише конкретну функцію з модуля?"
+    options: ["import func from module", "from module import func", "include func from module", "use module.func"]
+    answer: 1
+  - id: 18
+    question: "Що робить ключове слово 'pass'?"
+    options: ["Зупиняє цикл", "Переходить до наступної ітерації", "Нічого не робить (заглушка)", "Повертає None"]
+    answer: 2
+  - id: 19
+    question: "Який символ використовується для f-рядків (форматованих рядків)?"
+    options: ["f", "r", "b", "u"]
+    answer: 0
+  - id: 20
+    question: "Яка функція відкриває файл для читання або запису?"
+    options: ["read()", "open()", "file()", "load()"]
+    answer: 1
+  - id: 21
+    question: "Як додати елемент у кінець списку?"
+    options: [".add()", ".insert()", ".append()", ".push()"]
+    answer: 2
+  - id: 22
+    question: "Який результат виразу: 3 ** 2?"
+    options: ["6", "9", "1", "Помилка"]
+    answer: 1
+  - id: 23
+    question: "Який тип даних повертає функція input()?"
+    options: ["int", "float", "str", "bool"]
+    answer: 2
+  - id: 24
+    question: "Що таке віртуальне середовище (venv)?"
+    options: ["Емулятор ОС", "Ізольоване середовище для залежностей проекту", "Хмарний сервер", "IDE для Python"]
+    answer: 1
+  - id: 25
+    question: "Яке ключове слово використовується для асинхронного програмування?"
+    options: ["async", "thread", "parallel", "wait"]
+    answer: 0 

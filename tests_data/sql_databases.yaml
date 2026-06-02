@@ -1,0 +1,103 @@
+test_name: "Основи SQL та реляційних баз даних"
+time_limit: 1200
+questions:
+  - id: 1
+    question: "Що означає абревіатура SQL?"
+    options: ["Simple Query Language", "Structured Query Language", "Standard Query Logic", "System Query Link"]
+    answer: 1
+  - id: 2
+    question: "Яка команда використовується для вибірки даних з бази?"
+    options: ["GET", "PULL", "SELECT", "FETCH"]
+    answer: 2
+  - id: 3
+    question: "Яка команда оновлює існуючі записи в таблиці?"
+    options: ["UPDATE", "MODIFY", "CHANGE", "ALTER"]
+    answer: 0
+  - id: 4
+    question: "Яке ключове слово використовується для фільтрації записів у SELECT-запиті?"
+    options: ["FILTER", "WHERE", "HAVING", "SORT"]
+    answer: 1
+  - id: 5
+    question: "Як видалити таблицю з бази даних повністю?"
+    options: ["DELETE TABLE", "REMOVE TABLE", "DROP TABLE", "TRUNCATE TABLE"]
+    answer: 2
+  - id: 6
+    question: "Який JOIN повертає лише ті рядки, що мають збіги в обох таблицях?"
+    options: ["LEFT JOIN", "RIGHT JOIN", "FULL JOIN", "INNER JOIN"]
+    answer: 3
+  - id: 7
+    question: "Який оператор використовується для групування рядків з однаковими значеннями?"
+    options: ["ORDER BY", "GROUP BY", "SORT BY", "ALIGN BY"]
+    answer: 1
+  - id: 8
+    question: "Як відсортувати результати за спаданням?"
+    options: ["DESC", "ASC", "DOWN", "REVERSE"]
+    answer: 0
+  - id: 9
+    question: "Що таке PRIMARY KEY (Первинний ключ)?"
+    options: ["Будь-яке поле в таблиці", "Унікальний ідентифікатор кожного запису", "Ключ для шифрування", "Зовнішній зв'язок"]
+    answer: 1
+  - id: 10
+    question: "Яке ключове слово фільтрує дані ПІСЛЯ їх групування (GROUP BY)?"
+    options: ["WHERE", "FILTER", "HAVING", "CHECK"]
+    answer: 2
+  - id: 11
+    question: "Яка функція підраховує кількість рядків у результаті?"
+    options: ["SUM()", "TOTAL()", "COUNT()", "NUM()"]
+    answer: 2
+  - id: 12
+    question: "Як знайти середнє значення числового стовпця?"
+    options: ["AVG()", "MEAN()", "MEDIAN()", "MID()"]
+    answer: 0
+  - id: 13
+    question: "Яке обмеження (constraint) не дозволяє зберігати NULL значення?"
+    options: ["UNIQUE", "NOT NULL", "CHECK", "DEFAULT"]
+    answer: 1
+  - id: 14
+    question: "Який оператор шукає за заданим шаблоном рядка (наприклад, '%text%')?"
+    options: ["MATCH", "LIKE", "EQUALS", "SEARCH"]
+    answer: 1
+  - id: 15
+    question: "Який зв'язок встановлює FOREIGN KEY (Зовнішній ключ)?"
+    options: ["Між двома базами даних", "Між полем однієї таблиці та первинним ключем іншої", "Між користувачами", "Між серверами"]
+    answer: 1
+  - id: 16
+    question: "Що робить оператор IN?"
+    options: ["Перевіряє чи значення дорівнює NULL", "Перевіряє чи значення входить до заданого списку", "Додає дані в таблицю", "Об'єднує таблиці"]
+    answer: 1
+  - id: 17
+    question: "Яка команда додає нові рядки в таблицю?"
+    options: ["ADD", "PUT", "INSERT INTO", "CREATE ROW"]
+    answer: 2
+  - id: 18
+    question: "Що таке нормалізація бази даних?"
+    options: ["Процес створення бекапів", "Процес усунення надмірності даних та аномалій", "Шифрування паролів", "Очищення кешу"]
+    answer: 1
+  - id: 19
+    question: "Що робить команда TRUNCATE?"
+    options: ["Видаляє таблицю", "Очищає всі дані в таблиці, зберігаючи структуру", "Видаляє один рядок", "Перейменовує таблицю"]
+    answer: 1
+  - id: 20
+    question: "Як вибрати унікальні значення зі стовпця (без дублікатів)?"
+    options: ["SELECT UNIQUE", "SELECT DISTINCT", "SELECT DIFFERENT", "SELECT SINGLE"]
+    answer: 1
+  - id: 21
+    question: "Який тип даних найкраще підходить для зберігання тексту змінної довжини?"
+    options: ["INT", "VARCHAR", "BOOLEAN", "DATE"]
+    answer: 1
+  - id: 22
+    question: "Що поверне запит: SELECT 5 + NULL;"
+    options: ["5", "0", "NULL", "Помилку"]
+    answer: 2
+  - id: 23
+    question: "Який оператор об'єднує результати двох SELECT-запитів без дублікатів?"
+    options: ["JOIN", "UNION", "MERGE", "COMBINE"]
+    answer: 1
+  - id: 24
+    question: "Що таке індекс у базі даних?"
+    options: ["Номер рядка", "Структура даних для прискорення пошуку", "Пароль доступу", "Спеціальна таблиця логів"]
+    answer: 1
+  - id: 25
+    question: "Яка транзакційна властивість гарантує, що транзакція виконається повністю або не виконається взагалі?"
+    options: ["Consistency", "Isolation", "Durability", "Atomicity"]
+    answer: 3

@@ -1,0 +1,15 @@
+test_name: "Основи Python та Data Science"
+time_limit: 900
+questions:
+  - id: 1
+    question: "Яка бібліотека Python найчастіше використовується для роботи з багатовимірними масивами?"
+    options: ["Django", "Flask", "NumPy", "Pygame"]
+    answer: 2
+  - id: 2
+    question: "Що таке DataFrame у бібліотеці Pandas?"
+    options: ["Функція", "Двовимірна таблична структура даних", "Тип графіка", "Модуль для машинного навчання"]
+    answer: 1
+  - id: 3
+    question: "Який метод використовується для навчання моделі у Scikit-Learn?"
+    options: [".predict()", ".train()", ".fit()", ".transform()"]
+    answer: 2
